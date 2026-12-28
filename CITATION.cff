@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research software or its fixtures, please cite the version and commit."
+title: "Agent Boundary Lab"
+type: software
+authors:
+  - family-names: Olagbemide
+    given-names: Vincent
+version: 0.1.0
+repository-code: "https://github.com/vincentayorinde/agent-boundary-lab"
+license: Apache-2.0
+abstract: "An experimental offline research testbed for state-dependent admission of security-sensitive AI agent actions."
+keywords:
+  - AI safety
+  - agent security
+  - runtime oversight
+  - authorisation
+  - evaluation

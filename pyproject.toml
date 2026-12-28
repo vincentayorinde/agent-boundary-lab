@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-boundary-lab"
+version = "0.1.0"
+description = "Offline research testbed for verifying state-dependent AI agent actions"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.scripts]
+agent-boundary-lab = "agent_boundary_lab.replay:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_boundary_lab*"]
