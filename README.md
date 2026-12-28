@@ -46,6 +46,17 @@ python -m agent_boundary_lab.replay benchmarks/suite-v1.json \
   --json results/replay-v1.json --markdown results/README.md
 ```
 
+## How to use the lab
+
+- **Agent developers:** translate a tool-use safety requirement into a synthetic trajectory and compare admission policies.
+- **Security engineers:** test scope restrictions, approval freshness, revocation and payload binding in mock workflows.
+- **Researchers:** reproduce the benchmark, challenge its assumptions and evaluate stronger baselines.
+- **Distributed-systems engineers:** explore replay, retries and cumulative limits without accessing real systems.
+
+Example: if a simulated agent is authorised to deploy to a test environment, its proposal should not execute after the operator revokes that permission. The offline lab makes this expected behaviour a reproducible test case.
+
+Read the [practical usage guide](docs/usage.md) for runnable Python examples, evaluation instructions and use cases. The [landing page source](docs/index.html) is a lightweight public introduction with an interactive replay of actual synthetic fixture decisions.
+
 ## Initial experiment: v0.1
 
 Three policy configurations receive the same **scripted** action sequences and trusted control events.
@@ -78,6 +89,7 @@ Read the [complete results](results/README.md), [per-step evidence](results/repl
 | [benchmarks/](benchmarks/) | Versioned, inspectable synthetic trajectories |
 | [tests/](tests/) | Unit, concurrency and reproducibility checks |
 | [results/](results/) | Machine-readable decision records and summary |
+| [docs/usage.md](docs/usage.md) | Runnable examples, audiences and evaluation use cases |
 | [docs/research-agenda.md](docs/research-agenda.md) | Research questions, milestones and falsification criteria |
 | [docs/related-work.md](docs/related-work.md) | Prior work and comparison boundaries |
 | [docs/protocol.md](docs/protocol.md) | Experimental protocol and scoring |
