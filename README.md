@@ -2,6 +2,8 @@
 
 **Researching the boundary between an AI agent's proposed action and its execution.**
 
+[Visit the research website and explore the interactive replay](https://vincentayorinde.github.io/agent-boundary-lab/)
+
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Status: experimental](https://img.shields.io/badge/status-experimental-orange)
@@ -55,7 +57,7 @@ python -m agent_boundary_lab.replay benchmarks/suite-v1.json \
 
 Example: if a simulated agent is authorised to deploy to a test environment, its proposal should not execute after the operator revokes that permission. The offline lab makes this expected behaviour a reproducible test case.
 
-Read the [practical usage guide](docs/usage.md) for runnable Python examples, evaluation instructions and use cases. The [landing page source](docs/index.html) is a lightweight public introduction with an interactive replay of actual synthetic fixture decisions.
+Read the [practical usage guide](docs/usage.md) for runnable Python examples, evaluation instructions and use cases. The [research website](https://vincentayorinde.github.io/agent-boundary-lab/) is a lightweight public introduction with an interactive replay of actual synthetic fixture decisions.
 
 ## Initial experiment: v0.1
 
